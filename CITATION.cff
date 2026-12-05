@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+title: "DTP Learning Hub: Interactive Learning Software for Data Transmissions and Protocols"
+type: software
+license: CC-BY-4.0
+version: "1.0.0"
+doi: "10.5281/zenodo.24720771"
+authors:
+  - family-names: "Voicilă"
+    given-names: "Iulian-Teodor"
+    orcid: "https://orcid.org/0000-0002-6033-2934"
+    affiliation: "National University of Science and Technology POLITEHNICA Bucharest"
+  - family-names: "Serițan"
+    given-names: "George-Călin"
+    orcid: "https://orcid.org/0000-0001-7009-2615"
+    affiliation: "National University of Science and Technology POLITEHNICA Bucharest"
+abstract: >-
+  DTP Learning Hub is supplementary, browser-based learning software for data
+  transmissions and protocols. It provides guided labs, interactive experiments,
+  protocol simulations, visual models, self-assessment challenges and simulated
+  PCAP exports. The application runs from a standalone HTML file.
+keywords:
+  - data transmissions
+  - communication protocols
+  - communications engineering education
+  - interactive simulations
+  - OSI model
